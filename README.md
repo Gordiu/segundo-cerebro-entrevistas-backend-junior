@@ -130,7 +130,7 @@ Erros a evitar:
 | 🗺️ Mapa mental | [visão geral](prints/estudio/mapa-mental-visao-geral.jpg) · [Etapas do processo](prints/estudio/mapa-mental-etapas-processo.png) · [Fundamentos de Java](prints/estudio/mapa-mental-fundamentos-java.png) | 5 ramos: Etapas do processo seletivo, Fundamentos de Java, SQL e bancos de dados, Comportamentais/STAR e Carreira. |
 | 📘 Guia de estudos | [materiais/guia-de-estudos.pdf](materiais/guia-de-estudos.pdf) | Relatório do tipo "Guia de estudo", com síntese, perguntas e glossário. Exportado para o Google Docs e salvo em PDF. |
 | 📝 Teste (quiz) | [print da 1ª questão](prints/estudio/teste-quiz-pergunta-1.jpg) | 14 questões de múltipla escolha sobre Java, SQL e STAR. |
-| 🎞️ Slides | No notebook compartilhado | Roteiro de revisão para a véspera da entrevista. |
+| 🎞️ Slides | [capa](prints/estudio/slides-01-capa.png) · [cheatsheet back-end](prints/estudio/slides-04-cheatsheet-backend.png) | "Código de Sobrevivência: Véspera da Entrevista". Deck completo no notebook compartilhado (exportável em PDF/PPTX). |
 | 🎧 Resumo em Áudio | No notebook compartilhado | Formato "Análise detalhada", para revisar como podcast no caminho do trabalho. |
 
 ### Mapa mental
@@ -138,6 +138,12 @@ Erros a evitar:
 ![Mapa mental: visão geral](prints/estudio/mapa-mental-visao-geral.jpg)
 
 ![Mapa mental: etapas do processo seletivo](prints/estudio/mapa-mental-etapas-processo.png)
+
+### Slides
+
+![Slide 1: capa](prints/estudio/slides-01-capa.png)
+
+![Slide 4: cheatsheet de fundamentos da web](prints/estudio/slides-04-cheatsheet-backend.png)
 
 ---
 
